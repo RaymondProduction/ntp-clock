@@ -3,6 +3,8 @@
 This project displays real time fetched from an NTP server on an SSD1306 OLED screen using an ESP32-C3 Super Mini.  
 Time is synchronized automatically via Wi-Fi and shown in Kyiv timezone.
 
+![schema](schema.png)
+
 ## Requirements
 
 - ESP32-C3 Super Mini
